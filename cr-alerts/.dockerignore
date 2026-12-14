@@ -1,0 +1,12 @@
+.env
+__pycache__
+*.pyc
+*.session
+*.session-journal
+.venv
+.git
+auth.py
+create_bot_session.py
+check_sessions.py
+get_bot_chat_id.py
+Dockerfile.test
